@@ -1,0 +1,12 @@
+const input = require("readline-sync");
+
+let month = input.question("Please enter a month in the year."); //prompts user to input desired month
+console.log("Great, you chose " + month + "! Now can you guess which character is at which index?");
+let index = input.question("Please enter an integer to see what character is at that index."); //prompts user to input an integer
+console.log("The character " + month[index] + " is at index " + index + "!");//outputs character at that index
+
+let index2 = input.question("Did you get it right? Choose another integer.");//prompts user for another integer
+console.log("The character " + month[index2] + " is at index " + index2 + "!");//again, outputs character at that index
+
+let index3 = input.question("What about that time? Let's enter one more integer.");//prompts user for a final integer
+console.log("The character " + month[index3] + " is at index " + index3 + "! Great job!");//outputs character at that index
